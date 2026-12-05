@@ -1,0 +1,71 @@
+<!doctype html>
+<meta charset="utf-8">
+<!-- README image. Values are the real output of Quote > Build quote on the sample data (test sheet, 2026-12-05). -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: #F7FAF9; }
+  .card { width: 1200px; height: 640px; box-sizing: border-box; padding: 36px 48px 28px; font-family: Inter, sans-serif; color: #141F1E; display: flex; flex-direction: column; }
+  h1 { margin: 0; font-size: 34px; font-weight: 800; letter-spacing: -0.5px; }
+  h1 span { color: #0D5C63; }
+  .sub { margin: 6px 0 18px; font-size: 17px; color: #4A5D5B; }
+  .sheet { flex-shrink: 0; background: #fff; border: 1px solid #D6E2E0; border-radius: 10px; overflow: hidden; }
+  .bar { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid #D6E2E0; font-size: 14px; color: #4A5D5B; }
+  .menu { background: #BE5112; color: #fff; font-weight: 700; padding: 5px 12px; border-radius: 6px; }
+  .tab { margin-left: auto; font-weight: 600; color: #0D5C63; }
+  .doc { padding: 16px 28px 14px; }
+  .top { display: block; }
+  .q { font-size: 26px; font-weight: 800; letter-spacing: 1px; }
+  .meta { margin-top: 6px; display: grid; grid-template-columns: 96px auto; column-gap: 12px; row-gap: 2px; font-size: 14.5px; }
+  .meta b { font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; margin-top: 12px; }
+  th { text-align: left; font-weight: 700; padding: 6px 8px; border-bottom: 2px solid #141F1E; }
+  td { padding: 5px 8px; border-bottom: 1px solid #EEF3F2; }
+  .n { text-align: right; font-variant-numeric: tabular-nums; }
+  .d { color: #4A5D5B; }
+  .end { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 8px; }
+  .totals { width: 290px; font-size: 14.5px; }
+  .totals div { display: flex; justify-content: space-between; padding: 3px 8px; font-variant-numeric: tabular-nums; }
+  .totals .grand { border-top: 2px solid #141F1E; font-weight: 800; font-size: 16px; color: #0D5C63; margin-top: 2px; padding-top: 5px; }
+  .notes { font-size: 13.5px; color: #4A5D5B; max-width: 520px; padding-bottom: 4px; }
+  .notes b { color: #141F1E; }
+  .foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; font-size: 15px; color: #4A5D5B; }
+  .brand { display: flex; align-items: center; gap: 8px; font-weight: 800; color: #141F1E; font-size: 17px; }
+  .brand svg { width: 22px; height: 22px; color: #0D5C63; }
+</style>
+<div class="card" id="card">
+  <h1>Quote Builder <span>(Lite)</span> for Google Sheets</h1>
+  <div class="sub">Type your lines, click one menu item, get a print-ready quote with subtotal, tax and total.</div>
+  <div class="sheet">
+    <div class="bar"><span class="menu">Quote ▾</span> Build quote <span class="tab">Quote</span></div>
+    <div class="doc">
+      <div class="top">
+        <div class="q">QUOTE</div>
+        <div class="meta">
+          <b>From</b><span>Bright Studio</span>
+          <b>To</b><span>Sample Bakery</span>
+          <b>Quote no.</b><span>Q-001</span>
+          <b>Date</b><span>2026-12-05</span>
+        </div>
+      </div>
+      <table>
+        <tr><th>Item</th><th>Description</th><th class="n">Qty</th><th class="n">Unit price</th><th class="n">Amount</th></tr>
+        <tr><td>Logo design</td><td class="d">3 concepts, 2 rounds of changes</td><td class="n">1</td><td class="n">450.00</td><td class="n">450.00</td></tr>
+        <tr><td>Business cards</td><td class="d">Print-ready files</td><td class="n">1</td><td class="n">120.00</td><td class="n">120.00</td></tr>
+        <tr><td>Social media kit</td><td class="d">10 post templates</td><td class="n">1</td><td class="n">180.00</td><td class="n">180.00</td></tr>
+        <tr><td>Extra changes</td><td class="d">Per hour</td><td class="n">1.5</td><td class="n">60.00</td><td class="n">90.00</td></tr>
+      </table>
+      <div class="end">
+  <div class="notes"><b>Notes</b>&nbsp; Prices are in USD. 50% deposit to start.</div>
+      <div class="totals">
+          <div><span>Subtotal</span><span>840.00</span></div>
+          <div><span>Tax (8%)</span><span>67.20</span></div>
+          <div class="grand"><span>Total</span><span>907.20</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="brand"><svg viewBox="0 0 64 64"><g fill="currentColor"><path d="M9 31V21A10 10 0 0 1 19 11H37V6L51 15L37 24V19H19A2 2 0 0 0 17 21V31Z"/><path d="M10 43L16 37L25 46L49 22L55 28L25 58Z"/></g></svg>Repeatless</div>
+    <div>Sample data · Made with AI assistance</div>
+  </div>
+</div>
